@@ -29,6 +29,10 @@ source .venv/bin/activate
 - 잡을 보내고 잡을 처리함....
 
 ![img.png](img.png)
+
+1. delegate 전송 및 수행
+2. message handler 구축
+
  
 
 
