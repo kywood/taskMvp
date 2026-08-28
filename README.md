@@ -28,7 +28,7 @@ source .venv/bin/activate
 - 핸들러가 받아서 처리함
 - 잡을 보내고 잡을 처리함....
 
-
+![img.png](img.png)
  
 
 
